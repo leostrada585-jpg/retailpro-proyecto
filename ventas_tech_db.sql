@@ -8,7 +8,7 @@ DROP TABLE IF EXISTS categorias;
 
 -- SECCION 2 CREAR TABLAS
 
-create table categorias ( id_categoria int primary key ,nombre_categoria varchar(200) not null, descripcion varchar(50)
+create table categorias ( id_categoria int primary key ,nombre_categoria varchar(50) not null, descripcion varchar(200)
 )
 create table clientes ( id_cliente int primary key, nombre varchar(100) not null, 
 email varchar(100) UNIQUE, ciudad varchar(50), fecha_registro date not null
